@@ -1,10 +1,12 @@
 class Solution {
 public:
     int addDigits(int num) {
-        if(num==0){
+        if(num<10){
             return num;
         }
 
-        return 1+(num-1)%9;
+        return addDigits(num/10 + num%10);
+
+        // return 1+(num-1)%9;
     }
 };
