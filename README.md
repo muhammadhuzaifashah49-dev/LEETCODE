@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/0189-rotate-array) |
+| [2235-add-two-integers](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/2235-add-two-integers) |
 ## Quicksort
 |  |
 | ------- |
