@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/0283-move-zeroes) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -32,4 +33,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/0075-sort-colors) |
+## Hash Table
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
+## String
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
