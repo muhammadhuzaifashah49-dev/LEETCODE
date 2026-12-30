@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/2235-add-two-integers) |
 ## Quicksort
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
 |  |
@@ -60,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/muhammadhuzaifashah49-dev/LEETCODE/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
